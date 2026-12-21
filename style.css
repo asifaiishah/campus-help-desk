@@ -1,0 +1,6 @@
+body { font-family: Arial, sans-serif; max-width: 700px; margin: 2rem auto; padding: 0 1rem; background: #f4f7fb; color: #1b2a41; }
+header { background: #1b4f9c; color: #fff; padding: 1rem 1.5rem; border-radius: 8px; }
+h1 { margin: 0; font-size: 1.6rem; }
+section { background: #fff; margin-top: 1rem; padding: 1rem 1.5rem; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,.15); }
+li { margin-bottom: .4rem; }
+footer { margin-top: 1rem; font-size: .85rem; color: #555; }
